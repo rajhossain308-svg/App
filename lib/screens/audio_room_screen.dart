@@ -19,8 +19,8 @@ class AudioRoomScreen extends StatefulWidget {
 
 class _AudioRoomScreenState extends State<AudioRoomScreen> {
   // আপনার ZegoCloud AppID (সংখ্যা) এবং AppSign এখানে বসান
-  static const int appID = 145297;
-  static const String appSign = '612751183';
+  static const int appID = 612751183;
+  static const String appSign = '9cdad53c395fcdbb39f15dd61e578be5f97c290aeb31a31ecb4f35ef7efb19b1';
 
   late final String _userID;
   late final bool _isHost;
