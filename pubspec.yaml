@@ -10,7 +10,7 @@ dependencies:
   flutter:
     sdk: flutter
   cupertino_icons: ^1.0.8
-  zego_uikit_prebuilt_live_audio_room: ^3.16.12
+  zego_uikit_prebuilt_live_audio_room: ^3.16.11
 
 dev_dependencies:
   flutter_test:
